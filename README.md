@@ -10,7 +10,9 @@ rustup target add riscv64gc-unknown-none-elf`
 Then build the ELF binary
 `cargo build --release 
 Finally, convert the ELF binary to a COFF application
-`GenFw \ `
-`    -e UEFI_APPLICATION \`
-`    -o BOOTRISCV64.EFI \`
-    target/riscv64gc-unknown-none-elf/release/oxide-loader
+```
+GenFw \
+    -e UEFI_APPLICATION \
+    -o BOOTRISCV64.EFI \
+    target/riscv64gc-unknown-none-elf/release/hello-world
+```
